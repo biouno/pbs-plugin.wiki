@@ -18,6 +18,12 @@ Follow the instructions at [http://biouno.org/jenkins-update-site.html](http://b
 
 ## Configure
 
+Once the plug-in is installed, you can install configuring the global settings for the plug-in, under Manage Jenkins / Configure System. 
+
+The section PBS settings contains some information used to submit jobs and to generate logs and search for job results. You may want to adjust it according to your environment.
+
+Next you need to set up a PBS Slave. Under Manage Jenkins / Manage Nodes, you will need to create a PBS Slave. You can give it any name. But you must remember the label assigned to the node, as it will be used in the next steps.
+
 ## Submit jobs
 
 Now that you have a PBS Slave configured with a label, you will need to use the same label in your job configuration. That way, Jenkins will know that your job needs to be handled by the slave with the torque-client (so that it can use the qsub, qstat, and other utilities).
@@ -46,4 +52,6 @@ Going to the main screen in Jenkins, below the PBS queue status you will find a 
 
 ## Links
 
-* [https://registry.hub.docker.com/u/agaveapi/torque/](https://registry.hub.docker.com/u/agaveapi/torque/)
+* [Docker PBS Torque image](https://registry.hub.docker.com/u/agaveapi/torque/)
+* [Guide to set up a slave from Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Step+by+step+guide+to+set+up+master+and+slave+machines)
+* [More about distributed builds in Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/Distributed+builds)
