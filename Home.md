@@ -20,11 +20,17 @@ Follow the instructions at [http://biouno.org/jenkins-update-site.html](http://b
 
 Once the plug-in is installed, you can install configuring the global settings for the plug-in, under Manage Jenkins / Configure System. 
 
+![PBS plug-in Configuration](http://i.imgur.com/RhDmIT5.png)
+
 The section PBS settings contains some information used to submit jobs and to generate logs and search for job results. You may want to adjust it according to your environment.
 
 Next you need to set up a PBS Slave. Under Manage Jenkins / Manage Nodes, you will need to create a PBS Slave. You can give it any name. But you must remember the label assigned to the node, as it will be used in the next steps.
 
+![PBS plug-in Configuration](http://i.imgur.com/jbjrUNR.png)
+
 If everything worked, you should see the PBS queues in your server now being listed in the main screen, under the default Jenkins queue.
+
+![PBS plug-in Configuration](http://i.imgur.com/M11rOsb.png)
 
 ## Submit jobs
 
