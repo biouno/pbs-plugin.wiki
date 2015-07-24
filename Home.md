@@ -24,6 +24,8 @@ The section PBS settings contains some information used to submit jobs and to ge
 
 Next you need to set up a PBS Slave. Under Manage Jenkins / Manage Nodes, you will need to create a PBS Slave. You can give it any name. But you must remember the label assigned to the node, as it will be used in the next steps.
 
+If everything worked, you should see the PBS queues in your server now being listed in the main screen, under the default Jenkins queue.
+
 ## Submit jobs
 
 Now that you have a PBS Slave configured with a label, you will need to use the same label in your job configuration. That way, Jenkins will know that your job needs to be handled by the slave with the torque-client (so that it can use the qsub, qstat, and other utilities).
