@@ -22,6 +22,22 @@ Follow the instructions at [http://biouno.org/jenkins-update-site.html](http://b
 
 Now that you have a PBS Slave configured with a label, you will need to use the same label in your job configuration. That way, Jenkins will know that your job needs to be handled by the slave with the torque-client (so that it can use the qsub, qstat, and other utilities).
 
+Besides the label, the only part in the job configuration that you need to worry is the PBS script. That script is used directly by the qsub command, so you can copy and paste an existing script. Here is an example.
+
+```
+#!/bin/bash
+#PBS -l walltime=00:1:00
+#PBS -l nice=19
+#PBS -q debug
+
+date
+hostname
+sleep 5
+date
+```
+
+When you schedule the job in Jenkins, a new build will start. This build will run until it finds that the server has executed the job (by parsing the job output) or until you stop the job or Jenkins is restarted. You can track the progress of the job by clicking on its link in the PBS queue used, or by searching by its status.
+
 ## Search job status
 
 Going to the main screen in Jenkins, below the PBS queue status you will find a form to query for jobs in the PBS cluster. You can pass the job ID (11.localhost is only 11) and if the job output is still available it will be displayed in a new screen.
@@ -30,4 +46,4 @@ Going to the main screen in Jenkins, below the PBS queue status you will find a 
 
 ## Links
 
-[https://registry.hub.docker.com/u/agaveapi/torque/](https://registry.hub.docker.com/u/agaveapi/torque/)
+* [https://registry.hub.docker.com/u/agaveapi/torque/](https://registry.hub.docker.com/u/agaveapi/torque/)
