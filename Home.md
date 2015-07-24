@@ -56,7 +56,7 @@ When you schedule the job in Jenkins, a new build will start. This build will ru
 
 Going to the main screen in Jenkins, below the PBS queue status you will find a form to query for jobs in the PBS cluster. You can pass the job ID (11.localhost is only 11) and if the job output is still available it will be displayed in a new screen.
 
-// TODO: screen shots
+![Search job status](http://i.imgur.com/hBH20g8.png)
 
 ## Links
 
