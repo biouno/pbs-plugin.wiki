@@ -4,6 +4,10 @@ In the following sections you will learn about how to install, configure and use
 
 ## Design
 
+// TODO explain the idea behind the plug-in
+
+// TODO simple diagram
+
 ## Installation
 
 The slave that will be responsible for communicating with the PBS server needs the qsub, qstat and other executables available from packages like torque-client on Ubuntu. If you would like to use the Docker container for testing the PBS side, you can start it with the following command:
@@ -23,3 +27,7 @@ Now that you have a PBS Slave configured with a label, you will need to use the 
 Going to the main screen in Jenkins, below the PBS queue status you will find a form to query for jobs in the PBS cluster. You can pass the job ID (11.localhost is only 11) and if the job output is still available it will be displayed in a new screen.
 
 // TODO: screen shots
+
+## Links
+
+[https://registry.hub.docker.com/u/agaveapi/torque/](https://registry.hub.docker.com/u/agaveapi/torque/)
