@@ -4,7 +4,7 @@ In the following sections you will learn about how to install, configure and use
 
 ## Design
 
-// TODO explain the idea behind the plug-in
+The plug-in offers a custom slave, that uses the PBS client utility commands, e.g. qsub, qstat and pbsnodes, to submit jobs and monitor the queues in PBS servers. It is still under development and there are several features from other plug-ins that are being studied to be included (e.g. restore jobs when Jenkins is restarted but the job is still running in the cluster).
 
 // TODO simple diagram
 
