@@ -4,7 +4,11 @@ In the following sections you will learn about how to install, configure and use
 
 ## Installation
 
-The slave that will be responsible for communicating with the PBS server needs the qsub, qstat and other executables available from packages like torque-client on Ubuntu.
+The slave that will be responsible for communicating with the PBS server needs the qsub, qstat and other executables available from packages like torque-client on Ubuntu. If you would like to use the Docker container for testing the PBS side, you can start it with the following command:
+
+`docker run -h pbs.local -p 10022:22 --rm --name torque --privileged agaveapi/torque bash bash-4.1# /usr/bin/supervisord`
+
+Follow the instructions at [http://biouno.org/jenkins-update-site.html](http://biouno.org/jenkins-update-site.html) to grab the latest release of the plug-in binary and install to your local Jenkins.
 
 ## Configure
 
