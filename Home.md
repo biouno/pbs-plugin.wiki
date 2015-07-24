@@ -4,6 +4,8 @@ In the following sections you will learn about how to install, configure and use
 
 ## Installation
 
+The slave that will be responsible for communicating with the PBS server needs the qsub, qstat and other executables available from packages like torque-client on Ubuntu.
+
 ## Configure
 
 ## Run jobs
