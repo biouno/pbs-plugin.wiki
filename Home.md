@@ -14,7 +14,9 @@ Follow the instructions at [http://biouno.org/jenkins-update-site.html](http://b
 
 ## Configure
 
-## Run jobs
+## Submit jobs
+
+Now that you have a PBS Slave configured with a label, you will need to use the same label in your job configuration. That way, Jenkins will know that your job needs to be handled by the slave with the torque-client (so that it can use the qsub, qstat, and other utilities).
 
 ## Search job status
 
